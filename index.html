@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="theme-color" content="#030712">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Lucky Hlongwane | Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #030712;
+            color: #f9fafb;
+            scroll-behavior: smooth;
+            overscroll-behavior: none;
+        }
+        
+        .font-heading {
+            font-family: 'Plus+Jakarta+Sans', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(to right, #60a5fa, #a78bfa, #f472b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        /* Smooth scrolling for all devices */
+        html {
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+        }
+        
+        /* Better touch targets on mobile */
+        @media (max-width: 768px) {
+            button, a {
+                min-height: 44px;
+                min-width: 44px;
+            }
+        }
+        
+        /* Prevent text size adjustment on mobile */
+        html {
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+        
+        /* Optimize animations on mobile */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* Print optimization for 'Download CV' functionality */
+        @media print {
+            @page {
+                margin: 1cm;
+                size: A4;
+            }
+            body {
+                background-color: white !important;
+                color: black !important;
+            }
+            nav, footer, .no-print, button, .hero-buttons, .social-links {
+                display: none !important;
+            }
+            section {
+                padding: 10px 0 !important;
+                margin: 0 !important;
+                background: none !important;
+                border: none !important;
+            }
+            .glass-card {
+                background: none !important;
+                backdrop-filter: none !important;
+                border: none !important;
+                border-bottom: 1px solid #eee !important;
+                padding: 10px 0 !important;
+            }
+            h1, h2, h3, h4 {
+                color: black !important;
+                margin-top: 10px !important;
+            }
+            p, li, span {
+                color: #333 !important;
+            }
+            .gradient-text {
+                background: none !important;
+                -webkit-text-fill-color: black !important;
+                color: black !important;
+                font-weight: bold;
+            }
+            .text-blue-500, .text-blue-400, .text-purple-500, .text-pink-500, .text-emerald-500 {
+                color: #2563eb !important; /* Standard Blue for clarity */
+            }
+            /* Ensure text is visible and layout is flat */
+            .grid {
+                display: block !important;
+            }
+            .max-w-7xl {
+                max-width: 100% !important;
+            }
+            /* Hide project images to save space/ink if needed, or keep minimal */
+            img {
+                max-height: 200px;
+                object-fit: contain;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
